@@ -1,0 +1,14 @@
+package aulajava;
+
+import java.util.Scanner;
+
+public class Main {
+    public static void main(String[] args) {
+    Scanner sc = new Scanner(System.in);
+    Aluno a = new Aluno("Dudu", 18);
+
+    System.out.println("Nome");
+    a.setNome (sc.nextLine() );
+        System.out.println(a.getNome());
+    }
+}
